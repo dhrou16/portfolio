@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #0f172a;
+    color: white;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+}
+
+.logo{
+    font-size: 28px;
+    color: #38bdf8;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #38bdf8;
+}
+
+button{
+    padding: 12px 25px;
+    border: none;
+    background-color: #38bdf8;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #0ea5e9;
+}
+
+.hero{
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    gap: 50px;
+}
+
+.hero-text h2{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-text p{
+    font-size: 18px;
+    max-width: 500px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.hero-image img{
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+}
+
+.projects{
+    padding: 100px 10%;
+}
+
+.section-title{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #38bdf8;
+}
+
+.projects-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card{
+    background-color: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.6s;
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.project-card.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.project-card:hover{
+    transform: translateY(-10px);
+}
+
+.project-card img{
+    width: 100%;
+    display: block;
+}
+
+.project-card h3{
+    font-size: 24px;
+    margin: 20px;
+}
+
+.project-card p{
+    margin: 0 20px 20px;
+    line-height: 1.6;
+}
+
+.project-card button{
+    margin: 0 20px 20px;
+}
+
+.contact{
+    padding: 100px 10%;
+}
+
+.contact-form{
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+}
+
+.contact-form textarea{
+    height: 150px;
+    resize: none;
+}
+
+footer{
+    text-align: center;
+    padding: 30px;
+    background-color: #020617;
+}
+
+.menu-btn{
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.light-mode{
+    background-color: white;
+    color: black;
+}
+
+.light-mode .project-card{
+    background-color: #e2e8f0;
+}
+
+.light-mode .nav-links a{
+    color: black;
+}
+
+.light-mode footer{
+    background-color: #cbd5e1;
+}
+
+@media (max-width: 768px){
+
+    .navbar{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu-btn{
+        display: block;
+    }
+
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links.active{
+        display: flex;
+    }
+
+    .hero{
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    .hero-text h2{
+        font-size: 40px;
+    }
+
+    .hero-text p{
+        font-size: 16px;
+    }
+
+    .hero-image img{
+        width: 250px;
+        height: 250px;
+    }
+
+}
