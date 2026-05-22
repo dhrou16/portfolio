@@ -237,3 +237,86 @@ footer{
     }
 
 }
+.skills{
+    padding: 100px 10%;
+}
+
+.skills-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-card{
+    background-color: #1e293b;
+    padding: 20px 40px;
+    border-radius: 12px;
+    transition: 0.3s;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.skill-card:hover{
+    transform: scale(1.1);
+    background-color: #38bdf8;
+}
+.social-links{
+    margin-top: 15px;
+}
+
+.social-links a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social-links a:hover{
+    color: #38bdf8;
+}
+.loader{
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background-color: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.spinner{
+    width: 60px;
+    height: 60px;
+    border: 6px solid #1e293b;
+    border-top: 6px solid #38bdf8;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+#progress-bar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 5px;
+    background-color: #38bdf8;
+    z-index: 999;
+}
+
+#topBtn{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none;
+    padding: 15px 20px;
+    border-radius: 50%;
+    font-size: 20px;
+}

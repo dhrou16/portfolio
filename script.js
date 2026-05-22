@@ -42,3 +42,69 @@ specific code snippet, it is used to immediately trigger the scroll event listen
 project cards when the page loads, ensuring that the cards are shown without requiring the user to
 manually scroll. */
 window.dispatchEvent(new Event("scroll"));
+const typing = document.getElementById("typing");
+
+const text = "Front-End Developer";
+
+let index = 0;
+
+function typeText(){
+
+    if(index < text.length){
+
+        typing.innerHTML += text.charAt(index);
+
+        index++;
+
+        setTimeout(typeText, 100);
+
+    }
+
+}
+
+typeText();
+
+window.onload = function(){
+
+    document.querySelector(".loader").style.display = "none";
+
+}
+
+window.addEventListener("scroll", function(){
+
+    let scrollTop = document.documentElement.scrollTop;
+
+    let height =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+
+    let scrolled = (scrollTop / height) * 100;
+
+    document.getElementById("progress-bar").style.width = scrolled + "%";
+
+});
+
+const topBtn = document.getElementById("topBtn");
+
+window.addEventListener("scroll", function(){
+
+    if(window.scrollY > 300){
+
+        topBtn.style.display = "block";
+
+    }else{
+
+        topBtn.style.display = "none";
+
+    }
+
+});
+
+topBtn.onclick = function(){
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
